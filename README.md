@@ -486,7 +486,7 @@
 ## Nix 
 
 - [NixOS/nixpkgs](https://github.com/NixOS/nixpkgs) - Nix Packages collection & NixOS
-- [nixypanda/dotfiles](https://github.com/nixypanda/dotfiles) - My dotfiles + system configuration for NixOS and mac
+- [nixypanda/dotfiles](https://github.com/nixypanda/dotfiles) - Nix flake dotfiles and system configuration for NixOS, nix-darwin, and Home Manager (macOS + home server).
 
 ## Nushell 
 
