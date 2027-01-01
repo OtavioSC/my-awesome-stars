@@ -1980,7 +1980,7 @@
 - [alex-tdrn/zmk-config](https://github.com/alex-tdrn/zmk-config) - A 36 key layout with few layers and many combos
 - [peiyuanix/build-your-own-zerotier](https://github.com/peiyuanix/build-your-own-zerotier) - Build your own layer-2 virtual switch in less than 300 lines of code
 - [opendns/Security_Ninjas_AppSec_Training](https://github.com/opendns/Security_Ninjas_AppSec_Training) - OpenDNS application security training program
-- [Simpsonpt/AppSecEzine](https://github.com/Simpsonpt/AppSecEzine) - AppSec Ezine Public Repository.
+- [Simpsonpt/AppSecEzine](https://github.com/Simpsonpt/AppSecEzine) - A weekly collection of application security research, tools, and resources. 612 issues published between 2014 and 2025.
 - [security-prince/Resources-for-Application-Security](https://github.com/security-prince/Resources-for-Application-Security) - Some good resources for getting started with application security
 - [security-prince/Application-Security-Engineer-Interview-Questions](https://github.com/security-prince/Application-Security-Engineer-Interview-Questions) - Some of the questions which i was asked when i was giving interviews for Application/Product Security roles. I am sure this is not an exhaustive list but i felt these questions were important to be as
 - [LeonardoE95/OSCP](https://github.com/LeonardoE95/OSCP) - Knowledge for OSCP
